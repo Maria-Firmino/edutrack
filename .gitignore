@@ -1,0 +1,9 @@
+/config/local.php
+/storage/*
+!/storage/.gitkeep
+/.task-temp
+/.task-*
+/node_modules/
+*.log
+.DS_Store
+Thumbs.db
